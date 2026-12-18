@@ -3,7 +3,7 @@ const app = express();
 const PORT = 3000;
 
 app.get("/", (req, res) => {
-  res.send("<h1>Hello from my Dockerized Node.js Application!</h1><p>Task 4.2 completed successfully.</p>");
+  res.send("<h1>Hello from Task 5.3 - Version 2!</h1><p>Task 4.2 completed successfully.</p>");
 });
 
 app.get("/health", (req, res) => {
