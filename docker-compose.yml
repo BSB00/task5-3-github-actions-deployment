@@ -1,0 +1,7 @@
+services:
+  node-app:
+    build: .
+    container_name: task42-node-compose
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
