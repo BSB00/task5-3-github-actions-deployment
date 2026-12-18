@@ -41,7 +41,7 @@ jobs:
         run: |
           mkdir -p ~/.ssh
           chmod 700 ~/.ssh
-          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/task53_key
+          printf '%s' "$SSH_PRIVATE_KEY" | base64 --decode > ~/.ssh/task53_key
           chmod 600 ~/.ssh/task53_key
           ssh-keyscan -H "$VM_HOST" >> ~/.ssh/known_hosts
 
